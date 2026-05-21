@@ -1,0 +1,26 @@
+# Local dev files
+all_code.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Models (large binary files)
+models/*.pkl
+
+# Environment
+.env
+*.env
+
+# Conda
+.conda/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
